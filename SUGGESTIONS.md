@@ -259,6 +259,7 @@ main S-### numbers stay the same.
 - Version: both
 - Idea: Add one toggle to the Clips mod, "Auto clip on kill". When it's on, a clip saves automatically every time you get a kill. Add one setting for how many seconds before the kill the clip covers, for example a slider from 5 to 60 seconds. That's it: a toggle and a time setting. It reuses the existing clip recording.
 - Why: You never miss a good kill because you forgot to press the clip key. It's a small change on top of what Clips already does, and it goes well with S-001 (mic and desktop audio in clips).
+- Addition (abcfrosty, added after approval): add a toggle "Save kill clips in a separate Kills folder", on by default. When it's on, auto clips from kills go into a `Kills` subfolder inside the clips folder, so they're kept apart from clips saved by hand. If the client has a clips list or gallery, let it filter by Kills or All. Please fold this into the Clips work already in progress.
 - Notes: Frankie approved it. Being built with S-001 in the Clips work: an Auto clip on kill toggle, off by default, and a 5 to 60 second slider. Two kills close together extend one clip instead of saving twice.
 
 ### S-012: Auto Text hotkeys – send a chat message or command with one key
