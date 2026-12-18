@@ -317,3 +317,12 @@ main S-### numbers stay the same.
   - Optionally choose which parts to copy (only font, only colors, everything).
 - Why: Setting up a consistent look one module at a time takes forever. This makes the Lunar-style simple look (S-004) one click. Related: S-004, S-E09.
 
+### S-018: Pack mixer – add armor, and redesign the layout with categories
+- Status: open
+- Version: both
+- Idea: Add **armor** to the Pack mixer (pick the armor look from any pack, ideally per armor type: leather, chain, iron, gold, diamond), and redesign the Pack mixer so it can grow.
+  - The current side-by-side list works for a few things (crosshair, hearts, sky, particles), but it won't scale once items (S-005), armor and more are added.
+  - Use categories, for example tabs or a sidebar: Crosshair, Hearts/HUD, Sky, Particles, Armor, Items (weapons, tools, food, …), with a preview grid in each one showing what each pack offers and which pack it comes from.
+  - **Agent: you know the code and UI best. Think it through and pick the cleanest layout.** The goal is that it stays simple to use with many categories and many packs.
+- Why: Mixing parts from different packs is one of the client's best features, and armor is one of the most wanted parts. A categorized layout keeps it easy to use as more gets added. Related: S-005 (items, same Pack mixer), S-015 (sky picker).
+
