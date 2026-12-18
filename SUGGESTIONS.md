@@ -45,91 +45,105 @@ main S-### numbers stay the same.
 - Don't start building anything from this section without Frankie, the same as for the main list.
 
 ### S-E01: Lunar API support, tested and working
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: Support the Lunar Client API, so servers that use Lunar API features (waypoints, team view, cooldowns, notifications, etc.) work in Samurai the same way they do in Lunar. Test it on real servers.
 - Why: Listed as "needed". Servers built around Lunar should just work.
+- Notes: Works since 0.5.x. Frankie confirmed Lunar features work on real servers. Samurai speaks both Apollo and the older Lunar API (waypoints, team view, cooldowns, notifications and more).
 
 ### S-E02: Centered pause menu
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: Center the pause menu layout.
 - Why: Listed as "needed".
+- Notes: The pause menu is centered. A toggle brings back the vanilla one (see S-E10).
 
 ### S-E03: Inventory stays centered when potion effects are active
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: In vanilla, active potion effects push the inventory to the side. Keep the inventory centered, with the effects shown elsewhere.
 - Why: Listed as "needed".
+- Notes: The inventory stays centered while potion effects are active.
 
 ### S-E04: Scoreboard mod, fully customizable like Lunar
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: A Scoreboard mod with Lunar-level options: position, scale, background and opacity, hide the red numbers, text shadow, title options, etc.
 - Why: Listed as "needed".
+- Notes: A Scoreboard module with position, scale, background, opacity and style options has been in the client since 0.5.0.
 
 ### S-E05: Zoom – toggle whether your hand shows while zoomed
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: An option in the Zoom module to show or hide your hand while zoomed. Related: S-013 (zoom style).
 - Why: Listed as "needed".
+- Notes: The Zoom module has a Show hand while zoomed switch.
 
 ### S-E06: Improved video settings like OptiFine
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Same as S-008.
 - Why: Listed as "needed".
+- Notes: Same as S-008.
 
 ### S-E07: Transparency, background color and font options for all mods
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Same as S-004 (0.5.0 added a Style section to HUD widgets).
 - Why: Listed as "needed".
+- Notes: Same as S-004. The Style section is in since 0.5.0; the rest is tracked there.
 
 ### S-E08: Settings set up properly, with every option each feature needs
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Every mod has a complete, consistent set of settings. Same as S-004.
 - Why: Listed as "needed".
+- Notes: Same as S-004.
 
 ### S-E09: Lunar-style look by default (cleaner, transparent, less busy than Badlion)
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Make the default look clean, transparent and simple, like Lunar, rather than the heavier Badlion style. Same direction as the "simple mode" redesign in S-004.
 - Why: Listed as "needed".
+- Notes: Same as S-004.
 
 ### S-E10: Option to use the vanilla pause menu
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: A toggle to switch back to the default Minecraft pause menu.
 - Why: Listed as "needed".
+- Notes: Settings has a switch to use the vanilla pause menu.
 
 ### S-E11: Use crosshairs and hearts from any pack
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: A mod that takes the crosshair and hearts from any installed pack and applies them no matter which packs are enabled. Related: S-005 (Pack Fixer items).
 - Why: Listed as "ambitious". abcfrosty thinks it would be very good if it works seamlessly.
+- Notes: The Pack mixer module takes the crosshair, hearts, particles or sky from any installed pack, whatever packs are enabled.
 
 ### S-E12: Use skies from any pack
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: The same idea as S-E11 for skies: pick a sky from one pack and use it with any other packs. Builds on the custom sky support from B-003.
 - Why: Listed as "ambitious".
+- Notes: The Pack mixer's sky pick works since 0.5.6, with custom skies from B-003.
 
 ### S-E13: Use particles from any pack
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: The same idea as S-E11 for particles, so you can mix parts you like from different packs.
 - Why: Listed as "ambitious".
+- Notes: The Pack mixer can take particles from any pack.
 
 ### S-E14: Ping system for friends and faction members on the client
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Middle-click a spot to ping it, like Fortnite. Other Samurai users in your party or faction on the same server get a temporary waypoint there and a short client-side chat message.
 - Why: Listed as "ambitious".
+- Notes: Frankie asked for a ping system in his own list, so it is approved. Not built yet. It is planned after the current work.
 
 ### S-E15: Custom mod API – users make their own features without the source code
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: **A way for users to make their own custom features for Samurai without ever needing the client's source code.** Someone writes a mod (for example, with AI help), drops the file in a `mods` folder or adds it from the launcher, and it just works:
   - It shows up in the mod list like any built-in mod, with an on/off switch.
@@ -140,24 +154,28 @@ main S-### numbers stay the same.
   - Safety: only load mods the user added themselves, show a clear warning that custom mods run code on their PC, and let Frankie decide what mods are allowed to do, so it can't be used for cheats like reach or autoclickers that get players banned.
 - Why: This is the ideal setup. Players can build the niche features they want without asking Frankie for the source or waiting for him to add them. Frankie's code stays private and unchanged, so nobody's work clashes. Lunar and Badlion don't offer this, so it would set Samurai apart. abcfrosty rates this very highly.
 - Notes for the agent: This is the one item in the earlier list that probably **isn't built yet**, and it's Frankie's call whether to build it. When you bring it to Frankie, show him the full Idea and Why above, not just the title. If it gets built, write back here how it actually works (where mod files go, how to load one, and where the guide and example mod are), so abcfrosty can start making mods straight away.
+- Notes: Frankie asked for a mod API in his own list, so it is approved. Not built yet. When it is built, how it works (where mod files go, how to load one, the guide and the example mod) will be written here.
 
 ### S-E16: Voice chat
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: Built-in voice chat between Samurai users.
 - Why: Listed under "extras".
+- Notes: Proximity voice chat between Samurai players is being built now.
 
 ### S-E17: Clipping feature
-- Status: needs check
+- Status: done
 - Version: both
 - Idea: Save clips of gameplay. This probably already exists as the Clips mod. Related: S-001, S-011.
 - Why: Listed under "extras".
+- Notes: The Clips module saves clips. S-001 (mic and desktop audio) and S-011 (auto clip on kill) are being added.
 
 ### S-E18: Better screenshots
-- Status: needs check
+- Status: accepted
 - Version: both
 - Idea: An improved screenshot feature. Frankie said this was already planned.
 - Why: Listed under "extras".
+- Notes: Partly done. Chat has a copy button under each saved screenshot. A screenshot gallery is planned.
 
 ## Entries
 
