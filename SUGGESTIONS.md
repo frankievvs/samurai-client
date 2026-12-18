@@ -337,6 +337,11 @@ main S-### numbers stay the same.
     - **Crosshair and hearts:** shown on a sample HUD over a game background.
     - **Sky:** see S-015.
     - Previews should be light: render them only when visible, and reuse the fast loading and caching from S-015.
+  - **More categories (addition from abcfrosty), only if they fit without a lot of extra work:**
+    - **Sounds:** hit, bow, XP orb, eating and other sounds from any pack, each with a play button to hear it.
+    - **GUI:** inventory, hotbar, buttons and container textures from any pack.
+    - **Font:** use one pack's font with another pack's textures.
+  - **Keep it simple to use.** The Pack mixer should feel like a clean pack builder, not an overwhelming menu: sensible defaults, categories and previews do the work. If a category would add a lot of complexity, leave it for later and note why.
   - **Agent: you know the code and UI best. Think it through and pick the cleanest layout.** The goal is that it stays simple to use with many categories and many packs.
 - Why: Mixing parts from different packs is one of the client's best features, and armor is one of the most wanted parts. A categorized layout keeps it easy to use as more gets added. Related: S-005 (items, same Pack mixer), S-015 (sky picker).
 
@@ -358,4 +363,17 @@ main S-### numbers stay the same.
   - Layout for several items: a horizontal or vertical row, and optionally hide items you have none of.
   - Uses the shared Style options (S-004) so it matches other HUD mods. If the client already has a pot or item counter, extend it instead of making a second one.
 - Why: A pot counter is standard in every PvP client and essential in fights. Making it work for any item covers pearls, gapples and more in one module.
+
+### S-021: Discord status (Rich Presence)
+- Status: open
+- Version: both
+- Idea: Show Samurai in the player's Discord status, for example "Playing Samurai Client – ViperMC" with the client logo, the Minecraft version and time played. A toggle to turn it off, plus options for what to show (server name on or off, so players can hide where they play).
+- **Agent: ask Frankie how he wants this before building.** For example: what text and images to show, whether to show the server name by default, whether to add a "Download Samurai" button that links to the client, and whether it should run from the launcher or the game.
+- Why: Lunar and Badlion have it. It's free advertising for the client every time someone plays.
+
+### S-022: Item scale and held item position
+- Status: open
+- Version: both
+- Idea: Like Lunar's item scale options: change the size of the item in your hand (for example a smaller sword), and optionally move it (left/right, up/down, forward/back). Optionally scale dropped items in the world too. Keep the old animations working with it.
+- Why: Many PvP players prefer a smaller held item so it blocks less of the screen.
 
