@@ -114,3 +114,12 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Version: both
 - Idea: Add an Auto Text (hotkey) module, the same as Lunar Client's. The user makes a list of entries, each with a keybind and a message or command, for example `/play bedwars_eight_one`, `/p warp`, or `gg`. Pressing the key sends that text in chat once. You can add, edit and remove entries in a simple list. Keys don't fire while a chat box or menu is open, and there's a short cooldown so holding the key doesn't spam.
 - Why: This is a standard feature in Lunar that PvP players use all the time (requeueing, party commands, gg). abcfrosty considers it a must-have rather than a nice-to-have, so please treat it as high priority.
+
+### S-013: Zoom module – choose the zoom style (add OptiFine/Lunar-style smooth zoom)
+- Status: open
+- Version: both
+- Idea: Add a "Zoom style" option to the Zoom module with two choices:
+  - **Classic (current):** zooms in, and the mouse moves the same as normal.
+  - **Smooth (OptiFine/Lunar style):** while zoomed, the camera uses smooth, cinematic-style movement. Looking around slows down and the view keeps gliding for a moment after you stop moving the mouse, like OptiFine's zoom.
+  Keep the user's existing zoom settings (key, zoom amount, scroll to zoom, etc.) working with both styles.
+- Why: Many players are used to how OptiFine and Lunar zoom feels and prefer it. abcfrosty prefers the smooth style.

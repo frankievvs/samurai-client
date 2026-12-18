@@ -51,3 +51,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Actual: The default sky shows instead.
 - Notes: Possibly a missing setting (or missing custom-sky support) that keeps pack skies from applying. If it's a setting, it should be on by default or easy to find.
 - Notes: Not a setting. Samurai had no custom sky support. Adding native support for OptiFine and MCPatcher sky folders (sky properties, fades, blends, rotation, sun and moon), on by default as a Custom skies module.
+
+### B-004: Team View arrow jitters while moving
+- Status: open
+- Version: both
+- Steps: Turn on Team View with a teammate nearby, then walk, sprint or move the camera.
+- Expected: The arrow above the teammate's head moves smoothly with them.
+- Actual: The arrow jitters a lot while you or they are moving.
+- Notes: Fix this as part of the arrow redesign already in progress (S-007 and B-002). It's likely the arrow position isn't interpolated with partial ticks, so it snaps between tick positions instead of following the smoothly rendered player.
