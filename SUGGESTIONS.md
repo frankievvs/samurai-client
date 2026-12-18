@@ -298,3 +298,13 @@ main S-### numbers stay the same.
 - Why (fast loading): Without it, a picker for huge sky packs would be too slow to enjoy, and loading every sky at once would also hurt FPS and memory.
 - Why: Right now there's no real way to see what skies a pack has, especially packs with many skies. A preview grid and simple modes make it easy to find and use the sky you actually want. Related: B-003, S-E12.
 
+### S-016: Weather changer – set the weather, not just hide it
+- Status: open
+- Version: both
+- Idea: The Weather changer module can currently only hide weather. Let it set the weather on your client, whatever the server's real weather is:
+  - **Modes:** Server (default, no change), Clear (same as the current hide option), Rain, Thunderstorm (rain with sky darkening and lightning flashes), and Snow.
+  - **Any biome:** the chosen weather shows everywhere, so you can have snow in a desert or rain in a snowy biome. Snow uses the vanilla snowfall look, and rain uses vanilla rain, including splashes and sound.
+  - Optional: a strength slider (light to heavy) and a toggle for weather sounds.
+  - It's client-side only and visual only: it doesn't change anything on the server or for other players.
+- Why: A weather changer should let you choose your weather, not just switch it off. Players like setting a mood (snow, storms) for screenshots, clips and just playing.
+
