@@ -27,10 +27,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 ## Entries
 
 ### S-001: Clips mod – add microphone and desktop audio capture
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: The Clips mod currently seems to record only game audio. Add two new audio sources: your microphone, and full desktop (system) audio, such as Discord or music. Each gets its own simple on/off toggle alongside game audio. It needs to work reliably.
 - Why: Clips with your voice and the rest of your PC's sound are much more useful for sharing, and the toggles keep both optional.
+- Notes: Approved by Frankie. Being built now: Record microphone and Record desktop audio switches in Clips, each with a volume, off by default. Desktop audio leaves out the game's own sound so it is not doubled.
 
 ### S-002: Make blurred GUI background optional and customizable
 - Status: done
@@ -54,22 +55,25 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Frankie asked for this too. Partly done in 0.5.0: every HUD widget now has a Style section (font, shadow, background, border, radius, padding) and a transparent switch. The simple mode redesign is planned with it.
 
 ### S-005: Pack Fixer – pick individual items from any pack
-- Status: open
+- Status: declined
 - Version: both
 - Idea: In the Pack Fixer, let the user add a custom item override: choose a specific item (pickaxe, sword, golden apple, anything) from a specific pack and use it in place of the current one. These picks save to the user's own config of preferred items, and the UI shows them cleanly (for example a grid of item icons with the source pack name).
 - Why: Players often like single items from different packs and want to mix them without editing pack files by hand.
+- Notes: Frankie passed on this one for now. It can come back later.
 
 ### S-006: Merge the separate armor mods into one Armor mod
-- Status: open
+- Status: declined
 - Version: both
 - Idea: Replace the separate Helmet, Chestplate, Leggings (and Boots) mods with one Armor mod that has per-piece toggles and shared layout options.
 - Why: Fewer mods in the list, less clutter, and one place to configure everything.
+- Notes: Frankie passed on this one for now. It can come back later.
 
 ### S-007: Redesign the arrow above heads in Team View
-- Status: open
+- Status: declined
 - Version: both
 - Idea: The arrow shown above teammates' heads needs a clean, polished redesign, and it should be customizable (shape or style, size, color, opacity).
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
+- Notes: Frankie passed on this one for now. It can come back later.
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
 - Status: accepted
