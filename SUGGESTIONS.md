@@ -73,3 +73,9 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Version: both
 - Idea: The client doesn't use OptiFine and never will, but its Video Settings should offer a similar level of control. Add the settings OptiFine players expect, built natively: for example detail toggles (clouds, sky, sun/moon, stars, fog, weather, particles), animation toggles, render distance and performance options (smooth FPS, fast render, chunk updates), quality options (mipmaps, anisotropic filtering, antialiasing, connected or better grass), and dynamic lights and zoom if those aren't already client mods. Group them into clear sub-pages (Details, Animations, Quality, Performance) the same way OptiFine does.
 - Why: PvP players are used to tuning these settings, and the vanilla menu feels limited by comparison. Related: B-003 (custom pack skies) may fit into the same sky/detail settings work.
+
+### S-009: Turn off HUD modules directly from GUI edit mode
+- Status: open
+- Version: both
+- Idea: In the GUI/HUD edit mode (where you drag modules around), give each module that has an on-screen display a small "X" button, shown on hover or in a corner, that turns the module off right there. Modules without a visual display don't need it. Ideally there's also a quick way to turn a module back on without leaving edit mode, such as a right-click menu or a list of disabled modules.
+- Why: Right now you have to leave edit mode and go to the mods menu just to switch a module off, which slows down setting up your HUD.
