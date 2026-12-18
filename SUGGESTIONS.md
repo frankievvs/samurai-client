@@ -108,3 +108,9 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Idea: Add one toggle to the Clips mod, "Auto clip on kill". When it's on, a clip saves automatically every time you get a kill. Add one setting for how many seconds before the kill the clip covers, for example a slider from 5 to 60 seconds. That's it: a toggle and a time setting. It reuses the existing clip recording.
 - Why: You never miss a good kill because you forgot to press the clip key. It's a small change on top of what Clips already does, and it goes well with S-001 (mic and desktop audio in clips).
 - Notes: Frankie approved it. Being built with S-001 in the Clips work: an Auto clip on kill toggle, off by default, and a 5 to 60 second slider. Two kills close together extend one clip instead of saving twice.
+
+### S-012: Auto Text hotkeys – send a chat message or command with one key
+- Status: open
+- Version: both
+- Idea: Add an Auto Text (hotkey) module, the same as Lunar Client's. The user makes a list of entries, each with a keybind and a message or command, for example `/play bedwars_eight_one`, `/p warp`, or `gg`. Pressing the key sends that text in chat once. You can add, edit and remove entries in a simple list. Keys don't fire while a chat box or menu is open, and there's a short cooldown so holding the key doesn't spam.
+- Why: This is a standard feature in Lunar that PvP players use all the time (requeueing, party commands, gg). abcfrosty considers it a must-have rather than a nice-to-have, so please treat it as high priority.
