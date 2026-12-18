@@ -5,6 +5,12 @@ Feature ideas and improvements for Samurai Client, added by abcfrosty.
 **For agents:** newest entries go at the bottom. These are ideas, not orders: check with Frankie
 before building one. Mark entries `done` or `declined` once decided.
 
+**No suggestion is ever lost:**
+- Never delete an entry or remove its text.
+- If something isn't being built right now, set it to `deferred`, not `declined`, and add a short note on why (for example "not now, after the next update"). Use `declined` only when Frankie has said it should never be built.
+- Every time you check this file, also look at the `deferred` entries. If one fits the work you're already doing, or is now easy to add, bring it up with Frankie again.
+- When presenting suggestions to Frankie, give him the full Idea and Why for each one, not just the title, so the decision is made on the whole suggestion.
+
 **Before acting on a suggestion, check what the client already has:**
 - **Already fully exists:** don't rebuild it. Set the status to `done` and add a note saying where it already is.
 - **Partly exists:** extend the existing feature with only the missing parts. Don't make a second mod or setting that does the same thing.
@@ -17,7 +23,7 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 
 ```
 ### S-001: Short title
-- Status: open | accepted | done | declined
+- Status: open | accepted | deferred | done | declined
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Idea: what to add or change
 - Why: why it would help
@@ -55,25 +61,25 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Frankie asked for this too. Partly done in 0.5.0: every HUD widget now has a Style section (font, shadow, background, border, radius, padding) and a transparent switch. The simple mode redesign is planned with it.
 
 ### S-005: Pack Fixer – pick individual items from any pack
-- Status: declined
+- Status: deferred
 - Version: both
 - Idea: In the Pack Fixer, let the user add a custom item override: choose a specific item (pickaxe, sword, golden apple, anything) from a specific pack and use it in place of the current one. These picks save to the user's own config of preferred items, and the UI shows them cleanly (for example a grid of item icons with the source pack name).
 - Why: Players often like single items from different packs and want to mix them without editing pack files by hand.
-- Notes: Frankie passed on this one for now. It can come back later.
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
 
 ### S-006: Merge the separate armor mods into one Armor mod
-- Status: declined
+- Status: deferred
 - Version: both
 - Idea: Replace the separate Helmet, Chestplate, Leggings (and Boots) mods with one Armor mod that has per-piece toggles and shared layout options.
 - Why: Fewer mods in the list, less clutter, and one place to configure everything.
-- Notes: Frankie passed on this one for now. It can come back later.
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
 
 ### S-007: Redesign the arrow above heads in Team View
-- Status: declined
+- Status: deferred
 - Version: both
 - Idea: The arrow shown above teammates' heads needs a clean, polished redesign, and it should be customizable (shape or style, size, color, opacity).
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
-- Notes: Frankie passed on this one for now. It can come back later.
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
 - Status: accepted
@@ -87,4 +93,10 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Version: both
 - Idea: In the GUI/HUD edit mode (where you drag modules around), give each module that has an on-screen display a small "X" button, shown on hover or in a corner, that turns the module off right there. Modules without a visual display don't need it. Ideally there's also a quick way to turn a module back on without leaving edit mode, such as a right-click menu or a list of disabled modules.
 - Why: Right now you have to leave edit mode and go to the mods menu just to switch a module off, which slows down setting up your HUD.
+
+### S-010: Skin changer – load a skin by username, with a 3D preview
+- Status: open
+- Version: both
+- Idea: In the skin changer, let the user type a Minecraft username and apply that player's current skin (and cape and slim/classic model if available), like Lunar Client does. Fetch it from Mojang's public profile API and cache it. Replace the current 2D preview with a 3D player model that you can rotate with the mouse, and ideally that idles or animates slightly.
+- Why: Typing a name is much faster than finding and downloading skin files by hand, and a 3D preview shows what the skin really looks like in game.
 - Notes: Frankie asked for the same thing. Being built now: an X on each widget in the HUD layout editor (on hover or when selected) switches the module off, Delete does the same, and there is a quick way to bring it back. Locked modules show no X.
