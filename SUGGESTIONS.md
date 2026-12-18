@@ -291,5 +291,10 @@ main S-### numbers stay the same.
     - **Time-locked:** pick one sky and keep it all the time.
     - **Custom cycle:** pick skies (even from different packs) for day, sunset, night and sunrise, and they fade between each other as the time changes.
   - The Pack mixer can keep a shortcut that opens this, so nothing is lost for people who already use it.
+  - **Fast loading is a must.** Big sky packs (80+ skies) currently take ages to load. Make them feel instant:
+    - Scan packs and build the sky list and preview thumbnails once, in the background (for example in the Rust launcher side, if that's where pack scanning can run), then cache them on disk so later opens are instant. Only rebuild a pack's cache when the pack file changes.
+    - The grid loads small cached thumbnails first and fills in as you scroll, without freezing the game.
+    - Only load full-size sky textures to the GPU for the skies actually in use (the current one and the next one in the cycle), not all 80 at once.
+- Why (fast loading): Without it, a picker for huge sky packs would be too slow to enjoy, and loading every sky at once would also hurt FPS and memory.
 - Why: Right now there's no real way to see what skies a pack has, especially packs with many skies. A preview grid and simple modes make it easy to find and use the sky you actually want. Related: B-003, S-E12.
 
