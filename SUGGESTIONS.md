@@ -23,12 +23,134 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 
 ```
 ### S-001: Short title
-- Status: open | accepted | deferred | done | declined
+- Status: open | accepted | deferred | done | declined | needs check
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Idea: what to add or change
 - Why: why it would help
 - Notes: what the agent did (optional)
 ```
+
+## Earlier list (sent directly to Frankie, Dec 17, 2026)
+
+abcfrosty's first list, sent to Frankie before these files existed, logged here so nothing is lost.
+It is the oldest batch, which is why it sits above the numbered entries. IDs are `S-E##` so the
+main S-### numbers stay the same.
+
+**For agents, this section is a status check, not new work:**
+- Many of these may already be done or already in progress. For each one, check the current client
+  and set the status (`done`, `accepted`, `deferred`, `open`, or `declined` only if Frankie said never),
+  with a short note.
+- Where an entry is the same as a main entry (marked "Same as"), give it that entry's status and point to
+  it. Don't track or build it twice.
+- Don't start building anything from this section without Frankie, the same as for the main list.
+
+### S-E01: Lunar API support, tested and working
+- Status: needs check
+- Version: both
+- Idea: Support the Lunar Client API, so servers that use Lunar API features (waypoints, team view, cooldowns, notifications, etc.) work in Samurai the same way they do in Lunar. Test it on real servers.
+- Why: Listed as "needed". Servers built around Lunar should just work.
+
+### S-E02: Centered pause menu
+- Status: needs check
+- Version: both
+- Idea: Center the pause menu layout.
+- Why: Listed as "needed".
+
+### S-E03: Inventory stays centered when potion effects are active
+- Status: needs check
+- Version: both
+- Idea: In vanilla, active potion effects push the inventory to the side. Keep the inventory centered, with the effects shown elsewhere.
+- Why: Listed as "needed".
+
+### S-E04: Scoreboard mod, fully customizable like Lunar
+- Status: needs check
+- Version: both
+- Idea: A Scoreboard mod with Lunar-level options: position, scale, background and opacity, hide the red numbers, text shadow, title options, etc.
+- Why: Listed as "needed".
+
+### S-E05: Zoom – toggle whether your hand shows while zoomed
+- Status: needs check
+- Version: both
+- Idea: An option in the Zoom module to show or hide your hand while zoomed. Related: S-013 (zoom style).
+- Why: Listed as "needed".
+
+### S-E06: Improved video settings like OptiFine
+- Status: needs check
+- Version: both
+- Idea: Same as S-008.
+- Why: Listed as "needed".
+
+### S-E07: Transparency, background color and font options for all mods
+- Status: needs check
+- Version: both
+- Idea: Same as S-004 (0.5.0 added a Style section to HUD widgets).
+- Why: Listed as "needed".
+
+### S-E08: Settings set up properly, with every option each feature needs
+- Status: needs check
+- Version: both
+- Idea: Every mod has a complete, consistent set of settings. Same as S-004.
+- Why: Listed as "needed".
+
+### S-E09: Lunar-style look by default (cleaner, transparent, less busy than Badlion)
+- Status: needs check
+- Version: both
+- Idea: Make the default look clean, transparent and simple, like Lunar, rather than the heavier Badlion style. Same direction as the "simple mode" redesign in S-004.
+- Why: Listed as "needed".
+
+### S-E10: Option to use the vanilla pause menu
+- Status: needs check
+- Version: both
+- Idea: A toggle to switch back to the default Minecraft pause menu.
+- Why: Listed as "needed".
+
+### S-E11: Use crosshairs and hearts from any pack
+- Status: needs check
+- Version: both
+- Idea: A mod that takes the crosshair and hearts from any installed pack and applies them no matter which packs are enabled. Related: S-005 (Pack Fixer items).
+- Why: Listed as "ambitious". abcfrosty thinks it would be very good if it works seamlessly.
+
+### S-E12: Use skies from any pack
+- Status: needs check
+- Version: both
+- Idea: The same idea as S-E11 for skies: pick a sky from one pack and use it with any other packs. Builds on the custom sky support from B-003.
+- Why: Listed as "ambitious".
+
+### S-E13: Use particles from any pack
+- Status: needs check
+- Version: both
+- Idea: The same idea as S-E11 for particles, so you can mix parts you like from different packs.
+- Why: Listed as "ambitious".
+
+### S-E14: Ping system for friends and faction members on the client
+- Status: needs check
+- Version: both
+- Idea: Middle-click a spot to ping it, like Fortnite. Other Samurai users in your party or faction on the same server get a temporary waypoint there and a short client-side chat message.
+- Why: Listed as "ambitious".
+
+### S-E15: Simple API for custom mods
+- Status: needs check
+- Version: both
+- Idea: A simple mod API, so a mod someone writes (even with AI help) plugs straight into the client: it shows in the mod list, has its own settings page and HUD position, and works like any built-in mod. Include a short guide or example mod.
+- Why: Listed as "ambitious".
+
+### S-E16: Voice chat
+- Status: needs check
+- Version: both
+- Idea: Built-in voice chat between Samurai users.
+- Why: Listed under "extras".
+
+### S-E17: Clipping feature
+- Status: needs check
+- Version: both
+- Idea: Save clips of gameplay. This probably already exists as the Clips mod. Related: S-001, S-011.
+- Why: Listed under "extras".
+
+### S-E18: Better screenshots
+- Status: needs check
+- Version: both
+- Idea: An improved screenshot feature. Frankie said this was already planned.
+- Why: Listed under "extras".
 
 ## Entries
 
