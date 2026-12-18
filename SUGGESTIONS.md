@@ -280,3 +280,16 @@ main S-### numbers stay the same.
 - Why: You notice when someone is talking to you, even in busy chat.
 - Notes: Frankie approved it. Being built now: a Mention ping option in the Chat module with the vanilla note block pling, a volume slider and an optional highlight. It never pings on your own messages.
 
+### S-015: Sky picker – move skies out of the Pack mixer into the Custom skies module, with a preview grid and time-of-day modes
+- Status: open
+- Version: both
+- Idea: Build on the Custom skies module from 0.5.6 (B-003) and move sky picking there from the Pack mixer, so all sky options live in one place.
+  - **Understands packs with many skies.** Some packs have one sky, some have a day sky and a night sky, and sky-only packs can have 80+ skies, each set to a different time of day (OptiFine `sky/world0/skyN.properties` with fade times). Read all of them and know which time each one belongs to.
+  - **Grid view with real previews.** Show every sky from every installed pack as a proper preview tile (a rendered view of the sky, not a tiny icon), grouped by pack, with the time of day on each tile. Clicking a tile shows a bigger preview you can look around in.
+  - **Sky modes:**
+    - **Follow the pack:** use the pack's own day/night cycle and fade times, as the pack author intended.
+    - **Time-locked:** pick one sky and keep it all the time.
+    - **Custom cycle:** pick skies (even from different packs) for day, sunset, night and sunrise, and they fade between each other as the time changes.
+  - The Pack mixer can keep a shortcut that opens this, so nothing is lost for people who already use it.
+- Why: Right now there's no real way to see what skies a pack has, especially packs with many skies. A preview grid and simple modes make it easy to find and use the sky you actually want. Related: B-003, S-E12.
+
