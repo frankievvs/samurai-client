@@ -123,3 +123,9 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
   - **Smooth (OptiFine/Lunar style):** while zoomed, the camera uses smooth, cinematic-style movement. Looking around slows down and the view keeps gliding for a moment after you stop moving the mouse, like OptiFine's zoom.
   Keep the user's existing zoom settings (key, zoom amount, scroll to zoom, etc.) working with both styles.
 - Why: Many players are used to how OptiFine and Lunar zoom feels and prefer it. abcfrosty prefers the smooth style.
+
+### S-014: Chat module – ping sound when your name is mentioned
+- Status: open
+- Version: both
+- Idea: Add a "Mention ping" option to the Chat module, like Lunar's. When a chat message from another player contains your username (IGN), play a ping sound. Use the vanilla Minecraft note/ping sound by default (the one Lunar uses, for example the note block pling), with a volume slider. Optionally highlight the mention in chat. Don't ping on your own messages. If the Chat module already has this, just check it uses the vanilla ping sound and has a volume setting.
+- Why: You notice when someone is talking to you, even in busy chat.
