@@ -75,11 +75,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
 
 ### S-007: Redesign the arrow above heads in Team View
-- Status: deferred
+- Status: accepted
 - Version: both
 - Idea: The arrow shown above teammates' heads needs a clean, polished redesign, and it should be customizable (shape or style, size, color, opacity).
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
-- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update: Frankie approved it. Being built with B-002 in the waypoints work: a cleaner arrow with an outline, styles (arrow, chevron, dot), size, color and opacity, and server team colors as an option.
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
 - Status: accepted
@@ -96,13 +96,15 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Frankie asked for the same thing. Being built now: an X on each widget in the HUD layout editor (on hover or when selected) switches the module off, Delete does the same, and there is a quick way to bring it back. Locked modules show no X.
 
 ### S-010: Skin changer – load a skin by username, with a 3D preview
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: In the skin changer, let the user type a Minecraft username and apply that player's current skin (and cape and slim/classic model if available), like Lunar Client does. Fetch it from Mojang's public profile API and cache it. Replace the current 2D preview with a 3D player model that you can rotate with the mouse, and ideally that idles or animates slightly.
 - Why: Typing a name is much faster than finding and downloading skin files by hand, and a 3D preview shows what the skin really looks like in game.
+- Notes: Frankie approved it. Being built now: a username field that fetches the skin and slim or classic model from Mojang's public API with a cache, and a 3D preview you can drag to rotate that idles. Capes belong to accounts and cannot be copied, so the cape part is not possible.
 
 ### S-011: Clips mod – auto clip on kill
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: Add one toggle to the Clips mod, "Auto clip on kill". When it's on, a clip saves automatically every time you get a kill. Add one setting for how many seconds before the kill the clip covers, for example a slider from 5 to 60 seconds. That's it: a toggle and a time setting. It reuses the existing clip recording.
 - Why: You never miss a good kill because you forgot to press the clip key. It's a small change on top of what Clips already does, and it goes well with S-001 (mic and desktop audio in clips).
+- Notes: Frankie approved it. Being built with S-001 in the Clips work: an Auto clip on kill toggle, off by default, and a 5 to 60 second slider. Two kills close together extend one clip instead of saving twice.
