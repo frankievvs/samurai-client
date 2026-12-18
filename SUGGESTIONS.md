@@ -33,22 +33,25 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Why: Clips with your voice and the rest of your PC's sound are much more useful for sharing, and the toggles keep both optional.
 
 ### S-002: Make blurred GUI background optional and customizable
-- Status: open
+- Status: done
 - Version: both
 - Idea: The blur behind GUIs is currently always on. Add a toggle to turn it off, and ideally a blur strength setting.
 - Why: Some players don't like the blur or want better performance.
+- Notes: Already in the client since 0.5.0: Settings has a Menu blur switch and a strength slider.
 
 ### S-003: Nametags module (vanilla-style)
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: Add a Nametags module that lets you see your own nametag in third person, plus other small vanilla nametag options (for example text shadow, background on/off, opacity).
 - Why: A common feature in other PvP clients.
+- Notes: Frankie asked for the same thing. Being built now: your own nametag in third person, nicknames for yourself and for other players, with vanilla nametag options.
 
 ### S-004: Make settings consistent across all mods (plan for later)
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: Go through every mod so similar mods share the same settings. Right now some GUI/HUD mods have a transparency setting and others don't, even though they're all the same kind of mod. Every HUD mod should have the same core options (transparency, background, scale, color, etc.).
 - Why: Settings feel uneven and confusing. Frankie is also planning a redesign with a "simple mode" where HUD mods use the Minecraft font and transparent backgrounds, similar to Lunar Client. A consistent settings base makes that redesign easier, so plan both together.
+- Notes: Frankie asked for this too. Partly done in 0.5.0: every HUD widget now has a Style section (font, shadow, background, border, radius, padding) and a transparent switch. The simple mode redesign is planned with it.
 
 ### S-005: Pack Fixer – pick individual items from any pack
 - Status: open
@@ -69,13 +72,15 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: The client doesn't use OptiFine and never will, but its Video Settings should offer a similar level of control. Add the settings OptiFine players expect, built natively: for example detail toggles (clouds, sky, sun/moon, stars, fog, weather, particles), animation toggles, render distance and performance options (smooth FPS, fast render, chunk updates), quality options (mipmaps, anisotropic filtering, antialiasing, connected or better grass), and dynamic lights and zoom if those aren't already client mods. Group them into clear sub-pages (Details, Animations, Quality, Performance) the same way OptiFine does.
 - Why: PvP players are used to tuning these settings, and the vanilla menu feels limited by comparison. Related: B-003 (custom pack skies) may fit into the same sky/detail settings work.
+- Notes: Frankie asked for OptiFine-level video settings earlier. Planned for the next big update. Custom skies (B-003) come first.
 
 ### S-009: Turn off HUD modules directly from GUI edit mode
-- Status: open
+- Status: accepted
 - Version: both
 - Idea: In the GUI/HUD edit mode (where you drag modules around), give each module that has an on-screen display a small "X" button, shown on hover or in a corner, that turns the module off right there. Modules without a visual display don't need it. Ideally there's also a quick way to turn a module back on without leaving edit mode, such as a right-click menu or a list of disabled modules.
 - Why: Right now you have to leave edit mode and go to the mods menu just to switch a module off, which slows down setting up your HUD.
+- Notes: Frankie asked for the same thing. Being built now: an X on each widget in the HUD layout editor (on hover or when selected) switches the module off, Delete does the same, and there is a quick way to bring it back. Locked modules show no X.

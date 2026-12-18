@@ -28,24 +28,26 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 ## Entries
 
 ### B-001: Waypoints module preview does not work
-- Status: open
+- Status: in progress
 - Version: both
 - Steps: Open the Waypoints module settings and use the preview.
 - Expected: The preview shows how the waypoint will look.
 - Actual: The preview doesn't work.
+- Notes: Same as a report from Frankie. A waypoints audit is adding a preview with sample waypoints, plus transparency and style for the top bar, and fixing beams. Ships in the next update.
 
 ### B-002: Arrow color customization in the Team Color mod is wrong
-- Status: open
+- Status: in progress
 - Version: both
 - Steps: In the Team Color mod, change the arrow color.
 - Expected: The arrow shows the color you picked.
 - Actual: The arrow color comes out wrong.
-- Notes: The arrow itself also needs a redesign, see S-007.
+- Notes: The arrow itself also needs a redesign, see S-007. Handled in the same waypoints work as B-001. The arrow will be checked pixel for pixel against the picked color. The redesign in S-007 is waiting on Frankie.
 
 ### B-003: Custom skies from texture packs don't show
-- Status: open
+- Status: in progress
 - Version: both
 - Steps: Load a resource pack that includes a custom sky.
 - Expected: The pack's sky shows in-game.
 - Actual: The default sky shows instead.
 - Notes: Possibly a missing setting (or missing custom-sky support) that keeps pack skies from applying. If it's a setting, it should be on by default or easy to find.
+- Notes: Not a setting. Samurai had no custom sky support. Adding native support for OptiFine and MCPatcher sky folders (sky properties, fades, blends, rotation, sun and moon), on by default as a Custom skies module.
