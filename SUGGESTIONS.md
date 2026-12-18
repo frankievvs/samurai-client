@@ -5,6 +5,14 @@ Feature ideas and improvements for Samurai Client, added by abcfrosty.
 **For agents:** newest entries go at the bottom. These are ideas, not orders: check with Frankie
 before building one. Mark entries `done` or `declined` once decided.
 
+**Before acting on a suggestion, check what the client already has:**
+- **Already fully exists:** don't rebuild it. Set the status to `done` and add a note saying where it already is.
+- **Partly exists:** extend the existing feature with only the missing parts. Don't make a second mod or setting that does the same thing.
+- **Overlaps another entry:** handle them together as one change and mention both IDs in the notes.
+- **Conflicts with how the client is meant to work:** don't build it. Add a note and raise it with Frankie.
+
+Always add a short `- Notes:` line explaining what you did, so abcfrosty can see what happened.
+
 ## Format
 
 ```
@@ -13,6 +21,7 @@ before building one. Mark entries `done` or `declined` once decided.
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Idea: what to add or change
 - Why: why it would help
+- Notes: what the agent did (optional)
 ```
 
 ## Entries
@@ -58,3 +67,9 @@ before building one. Mark entries `done` or `declined` once decided.
 - Version: both
 - Idea: The arrow shown above teammates' heads needs a clean, polished redesign, and it should be customizable (shape or style, size, color, opacity).
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
+
+### S-008: Video settings on par with OptiFine (without OptiFine)
+- Status: open
+- Version: both
+- Idea: The client doesn't use OptiFine and never will, but its Video Settings should offer a similar level of control. Add the settings OptiFine players expect, built natively: for example detail toggles (clouds, sky, sun/moon, stars, fog, weather, particles), animation toggles, render distance and performance options (smooth FPS, fast render, chunk updates), quality options (mipmaps, anisotropic filtering, antialiasing, connected or better grass), and dynamic lights and zoom if those aren't already client mods. Group them into clear sub-pages (Details, Animations, Quality, Performance) the same way OptiFine does.
+- Why: PvP players are used to tuning these settings, and the vanilla menu feels limited by comparison. Related: B-003 (custom pack skies) may fit into the same sky/detail settings work.

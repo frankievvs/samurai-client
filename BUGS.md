@@ -5,11 +5,19 @@ Bug reports for Samurai Client, added by abcfrosty.
 **For agents:** newest entries go at the bottom. Work on entries with `Status: open`.
 When one is fixed, change its status to `fixed` (or tell abcfrosty) so it isn't picked up again.
 
+**Before fixing a bug, check whether it still happens:**
+- **Already fixed:** set the status to `fixed` and add a note naming the version or change that fixed it.
+- **Duplicate of another entry or a known issue:** fix it once and mention both IDs in the notes.
+- **Can't reproduce:** set the status to `needs info` and write what you tried, so abcfrosty can add details.
+- **Not actually a bug (works as intended):** set the status to `not a bug` and explain briefly. If it's really a feature request, add it to SUGGESTIONS.md.
+
+Always add a short `- Notes:` line explaining what you did, so abcfrosty can see what happened.
+
 ## Format
 
 ```
 ### B-001: Short title
-- Status: open | in progress | fixed
+- Status: open | in progress | fixed | needs info | not a bug
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Steps: how to make it happen
 - Expected: what should happen
