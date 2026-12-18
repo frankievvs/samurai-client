@@ -21,14 +21,14 @@ When one is fixed, change its status to `fixed` (or tell abcfrosty) so it isn't 
 
 ### B-001: Waypoints module preview does not work
 - Status: open
-- Version: not specified
+- Version: both
 - Steps: Open the Waypoints module settings and use the preview.
 - Expected: The preview shows how the waypoint will look.
 - Actual: The preview doesn't work.
 
 ### B-002: Arrow color customization in the Team Color mod is wrong
 - Status: open
-- Version: not specified
+- Version: both
 - Steps: In the Team Color mod, change the arrow color.
 - Expected: The arrow shows the color you picked.
 - Actual: The arrow color comes out wrong.
@@ -36,7 +36,7 @@ When one is fixed, change its status to `fixed` (or tell abcfrosty) so it isn't 
 
 ### B-003: Custom skies from texture packs don't show
 - Status: open
-- Version: not specified
+- Version: both
 - Steps: Load a resource pack that includes a custom sky.
 - Expected: The pack's sky shows in-game.
 - Actual: The default sky shows instead.
