@@ -133,8 +133,9 @@ main S-### numbers stay the same.
 - Version: both
 - Idea: **A way for users to make their own custom features for Samurai without ever needing the client's source code.** Someone writes a mod (for example, with AI help), drops the file in a `mods` folder or adds it from the launcher, and it just works:
   - It shows up in the mod list like any built-in mod, with an on/off switch.
-  - It gets its own settings page, built from simple settings it declares (toggle, slider, color, keybind, text).
-  - If it draws something on screen, it shows up in the HUD editor and can be moved, scaled and styled like other HUD mods.
+  - It gets its own settings page, built from simple settings it declares (toggle, slider, color, keybind, text, dropdown). The mod's author fully decides which settings the mod has, and can add, change or remove them in later versions without breaking saved configs.
+  - The author also controls how the mod looks: its settings page layout (sections, order, labels, descriptions) and how its on-screen display is drawn. By default it uses the client's own UI style so it fits in, but it can be customized.
+  - If it draws something on screen, it shows up in the HUD editor and can be moved, scaled and styled like other HUD mods, including the shared style options (transparency, background, font) from S-004.
   - Making one should be simple, not confusing: a small, stable set of hooks (render HUD, tick, key press, chat message, settings), plus one short guide and a ready-to-copy example mod that someone could hand to an AI to build their own.
   - Safety: only load mods the user added themselves, show a clear warning that custom mods run code on their PC, and let Frankie decide what mods are allowed to do, so it can't be used for cheats like reach or autoclickers that get players banned.
 - Why: This is the ideal setup. Players can build the niche features they want without asking Frankie for the source or waiting for him to add them. Frankie's code stays private and unchanged, so nobody's work clashes. Lunar and Badlion don't offer this, so it would set Samurai apart. abcfrosty rates this very highly.
