@@ -128,11 +128,17 @@ main S-### numbers stay the same.
 - Idea: Middle-click a spot to ping it, like Fortnite. Other Samurai users in your party or faction on the same server get a temporary waypoint there and a short client-side chat message.
 - Why: Listed as "ambitious".
 
-### S-E15: Simple API for custom mods
+### S-E15: Custom mod API – users make their own features without the source code
 - Status: needs check
 - Version: both
-- Idea: A simple mod API, so a mod someone writes (even with AI help) plugs straight into the client: it shows in the mod list, has its own settings page and HUD position, and works like any built-in mod. Include a short guide or example mod.
-- Why: Listed as "ambitious".
+- Idea: **A way for users to make their own custom features for Samurai without ever needing the client's source code.** Someone writes a mod (for example, with AI help), drops the file in a `mods` folder or adds it from the launcher, and it just works:
+  - It shows up in the mod list like any built-in mod, with an on/off switch.
+  - It gets its own settings page, built from simple settings it declares (toggle, slider, color, keybind, text).
+  - If it draws something on screen, it shows up in the HUD editor and can be moved, scaled and styled like other HUD mods.
+  - Making one should be simple, not confusing: a small, stable set of hooks (render HUD, tick, key press, chat message, settings), plus one short guide and a ready-to-copy example mod that someone could hand to an AI to build their own.
+  - Safety: only load mods the user added themselves, show a clear warning that custom mods run code on their PC, and let Frankie decide what mods are allowed to do, so it can't be used for cheats like reach or autoclickers that get players banned.
+- Why: This is the ideal setup. Players can build the niche features they want without asking Frankie for the source or waiting for him to add them. Frankie's code stays private and unchanged, so nobody's work clashes. Lunar and Badlion don't offer this, so it would set Samurai apart. abcfrosty rates this very highly.
+- Notes for the agent: This is the one item in the earlier list that probably **isn't built yet**, and it's Frankie's call whether to build it. When you bring it to Frankie, show him the full Idea and Why above, not just the title. If it gets built, write back here how it actually works (where mod files go, how to load one, and where the guide and example mod are), so abcfrosty can start making mods straight away.
 
 ### S-E16: Voice chat
 - Status: needs check
