@@ -346,3 +346,16 @@ main S-### numbers stay the same.
 - Idea: Add a Layout setting to the Coordinates module: **Vertical** (current: X, Y and Z on separate lines) or **Horizontal** (all on one line, for example `X: 120  Y: 64  Z: -340`), like Lunar. Any extra lines the module shows (direction, biome, etc.) should follow the same layout or sit at the end of the line.
 - Why: Lunar has it, and many players prefer a compact one-line coordinates display that takes up less screen space.
 
+### S-020: Item counter module (like Lunar)
+- Status: open
+- Version: both
+- Idea: A HUD module that counts how many of chosen items you have in your inventory, like Lunar's item counter.
+  - **Default:** Instant Health II splash potions, so it works as a pot counter straight away.
+  - **Add as many items as you want:** pick any item (pearls, golden apples, arrows, steak, other potion types, etc.) from a list or by holding it and pressing "Add held item". Potions should be told apart by effect and level, for example Health II splash vs. Speed II.
+  - **Two display styles, per module:**
+    - **Text:** for example `17 Pots`, or `Pearls: 8`.
+    - **Icon:** the item's inventory icon with the count in its bottom-right corner, like a hotbar slot.
+  - Layout for several items: a horizontal or vertical row, and optionally hide items you have none of.
+  - Uses the shared Style options (S-004) so it matches other HUD mods. If the client already has a pot or item counter, extend it instead of making a second one.
+- Why: A pot counter is standard in every PvP client and essential in fights. Making it work for any item covers pearls, gapples and more in one module.
+
