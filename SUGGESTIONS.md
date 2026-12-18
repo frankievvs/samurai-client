@@ -332,3 +332,9 @@ main S-### numbers stay the same.
   - **Agent: you know the code and UI best. Think it through and pick the cleanest layout.** The goal is that it stays simple to use with many categories and many packs.
 - Why: Mixing parts from different packs is one of the client's best features, and armor is one of the most wanted parts. A categorized layout keeps it easy to use as more gets added. Related: S-005 (items, same Pack mixer), S-015 (sky picker).
 
+### S-019: Coordinates module – horizontal layout option
+- Status: open
+- Version: both
+- Idea: Add a Layout setting to the Coordinates module: **Vertical** (current: X, Y and Z on separate lines) or **Horizontal** (all on one line, for example `X: 120  Y: 64  Z: -340`), like Lunar. Any extra lines the module shows (direction, biome, etc.) should follow the same layout or sit at the end of the line.
+- Why: Lunar has it, and many players prefer a compact one-line coordinates display that takes up less screen space.
+
