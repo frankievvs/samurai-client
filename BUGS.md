@@ -61,3 +61,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Fix this as part of the arrow redesign already in progress (S-007 and B-002). It's likely the arrow position isn't interpolated with partial ticks, so it snaps between tick positions instead of following the smoothly rendered player.
 - Notes: Sent to the waypoints and team arrow work (B-002, S-007). The arrow will follow the smoothly drawn player position each frame instead of snapping between ticks.
 
+### B-005: FPS module – can't change the color of the "FPS" label, only the number
+- Status: open
+- Version: both
+- Steps: Open the FPS module's settings and change the text color.
+- Expected: You can color both the number and the "FPS" label, either together or separately.
+- Actual: Only the number changes color. The word "FPS" keeps its default color.
+- Notes: Probably an oversight. Check the other HUD modules that show a label plus a value (CPS, ping, coordinates, etc.) for the same problem, and give them all a label color and a value color.
+

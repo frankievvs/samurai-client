@@ -208,18 +208,18 @@ main S-### numbers stay the same.
 - Notes: Frankie asked for this too. Partly done in 0.5.0: every HUD widget now has a Style section (font, shadow, background, border, radius, padding) and a transparent switch. The simple mode redesign is planned with it.
 
 ### S-005: Pack Fixer – pick individual items from any pack
-- Status: deferred
+- Status: open
 - Version: both
 - Idea: In the Pack Fixer, let the user add a custom item override: choose a specific item (pickaxe, sword, golden apple, anything) from a specific pack and use it in place of the current one. These picks save to the user's own config of preferred items, and the UI shows them cleanly (for example a grid of item icons with the source pack name).
 - Why: Players often like single items from different packs and want to mix them without editing pack files by hand.
-- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update (abcfrosty): moved back to open and ready for Frankie to decide again. It should be simple: the Pack mixer already takes crosshair, hearts, sky and particles from any pack, so this extends that to individual items (weapons, tools, food, etc.) with a slightly reworked display (an item grid showing the source pack). Please show Frankie the full Idea and Why.
 
 ### S-006: Merge the separate armor mods into one Armor mod
-- Status: deferred
+- Status: open
 - Version: both
 - Idea: Replace the separate Helmet, Chestplate, Leggings (and Boots) mods with one Armor mod that has per-piece toggles and shared layout options.
 - Why: Fewer mods in the list, less clutter, and one place to configure everything.
-- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.)
+- Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update (abcfrosty): moved back to open and ready for Frankie to decide again. Please show him the full Idea and Why.
 
 ### S-007: Redesign the arrow above heads in Team View
 - Status: accepted
@@ -307,4 +307,13 @@ main S-### numbers stay the same.
   - Optional: a strength slider (light to heavy) and a toggle for weather sounds.
   - It's client-side only and visual only: it doesn't change anything on the server or for other players.
 - Why: A weather changer should let you choose your weather, not just switch it off. Players like setting a mood (snow, storms) for screenshots, clips and just playing.
+
+### S-017: "Apply to all" for module styles
+- Status: open
+- Version: both
+- Idea: In a module's Style section, add an "Apply to all modules" button that copies its style (font such as the Minecraft font, transparent background, background color, text color, shadow, border, etc.) to every HUD module in one click.
+  - Show a confirmation first ("Apply this style to all X modules?") so nobody does it by accident, ideally with Undo afterwards like the HUD editor's.
+  - Optional checkbox: "Also use this style for new modules", so modules added later (including custom mods from S-E15) start with the same look.
+  - Optionally choose which parts to copy (only font, only colors, everything).
+- Why: Setting up a consistent look one module at a time takes forever. This makes the Lunar-style simple look (S-004) one click. Related: S-004, S-E09.
 
