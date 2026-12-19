@@ -410,3 +410,12 @@ main S-### numbers stay the same.
 - Idea: Split out from S-014, where it was added after approval but not shipped in 0.5.10 (0.5.10 marks your name in fixed bold yellow). Let the user pick the color for their name in chat, like Lunar: a color picker (with chroma if the client has it), bold on or off, and a choice to color your name only in mentions or everywhere it appears in chat.
 - Why: Your name always stands out in a color you like, which is a standard Lunar option. Related: S-014.
 
+### S-027: Distant terrain (LODs) – keep rendering chunks you've already seen, like Voxy
+- Status: open
+- Version: both
+- Idea: A Samurai version of Voxy / Distant Horizons-style LODs (Frankie knows this feature). Every chunk the client has already loaded gets saved locally as a simplified, low-detail copy. Past the normal render distance, those saved chunks keep drawing as LODs, so the view goes far beyond what the server sends, with no extra load on the server.
+  - Only uses chunks the player has actually seen. It never asks the server for more and never shows anything new, so it's a visual feature, not an advantage. Far terrain is a snapshot and can be out of date.
+  - Settings: on/off, LOD distance, detail level, a disk cache limit, and clear cache (per server and per world, and per dimension).
+  - It must be fast: build and save LODs in the background, draw them in big batched meshes, and fade them in so FPS stays high on 1.8.9 and 1.7.10.
+- Why: Huge view distances make the game look amazing for screenshots, clips and just playing, and keeping already-seen terrain is the cheap way to get them on a server.
+
