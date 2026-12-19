@@ -395,8 +395,8 @@ main S-### numbers stay the same.
 - Status: open
 - Version: both
 - Idea: Right now there are only server-sent waypoints. Add your own waypoints, like Lunar:
-  - **Create key** (placeholder: one key; B is already push-to-talk for proximity chat, so pick a free default): opens a small popup with your current coordinates filled in, plus a name field and a color picker. Save, and the waypoint appears with the same beam, label and ground marker (S-024) as server waypoints.
-  - **Waypoints menu key** (placeholder: M): a list of all your waypoints where you can edit the name, color and coordinates, show or hide, and delete. Filter by dimension (Overworld, Nether, End).
+  - **Create key** (default: **N**): opens a small popup with your current coordinates filled in, plus a name field and a color picker. Save, and the waypoint appears with the same beam, label and ground marker (S-024) as server waypoints.
+  - **Waypoints menu key** (default: **M**): a list of all your waypoints where you can edit the name, color and coordinates, show or hide, and delete. Filter by dimension (Overworld, Nether, End).
   - Waypoints are saved per server (and per world in singleplayer) and per dimension, so they only show where they belong. They stay between sessions.
   - Optional: a "death waypoint" set automatically where you last died.
 - Why: Personal waypoints are a core feature in Lunar and Badlion, and needed for marking bases, loot, raid targets and so on. Related: S-024, B-006.
