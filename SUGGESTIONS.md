@@ -284,6 +284,7 @@ main S-### numbers stay the same.
 - Version: both
 - Idea: Add a "Mention ping" option to the Chat module, like Lunar's. When a chat message from another player contains your username (IGN), play a ping sound. Use the vanilla Minecraft note/ping sound by default (the one Lunar uses, for example the note block pling), with a volume slider. Optionally highlight the mention in chat. Don't ping on your own messages. If the Chat module already has this, just check it uses the vanilla ping sound and has a volume setting.
 - Why: You notice when someone is talking to you, even in busy chat.
+- Addition (abcfrosty, added after approval): make the highlight a **custom color you pick for your name**, like Lunar. Wherever your username appears in chat, it's drawn in that color (with an optional bold), so your name always stands out. Add a color picker (with chroma if the client has it), and an option to color your name only in mentions or everywhere in chat. Please fold this into the Mention ping work already in progress.
 - Notes: Frankie approved it. Being built now: a Mention ping option in the Chat module with the vanilla note block pling, a volume slider and an optional highlight. It never pings on your own messages.
 
 ### S-015: Sky picker – move skies out of the Pack mixer into the Custom skies module, with a preview grid and time-of-day modes
