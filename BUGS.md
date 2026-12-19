@@ -69,3 +69,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Actual: Only the number changes color. The word "FPS" keeps its default color.
 - Notes: Probably an oversight. Check the other HUD modules that show a label plus a value (CPS, ping, coordinates, etc.) for the same problem, and give them all a label color and a value color.
 
+### B-006: Waypoint beams still don't show (after the 0.5.8 fix)
+- Status: open
+- Version: both
+- Steps: On 0.5.8 or later, join a server that sends waypoints (abcfrosty plays on ViperMC HCF, which sets waypoints with commands such as `/f focus` and `/f rally`), with beams turned on in the Waypoints module.
+- Expected: Each waypoint shows a beam from its spot into the sky, as in the 0.5.8 notes and the Waypoints preview.
+- Actual: No beams show in game. Labels and the rest seem to work.
+- Notes: 0.5.8 fixed beams for servers on Apollo older than 1.2.7, so this may be a different case: a newer Apollo, the older Lunar API (non-Apollo), a waypoint the server marks with no beam, or a render setting hiding it. If the cause isn't clear, set this to `needs info` and say what abcfrosty should check (server, version, settings), and he'll add it.
+

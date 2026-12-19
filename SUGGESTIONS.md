@@ -378,3 +378,16 @@ main S-### numbers stay the same.
 - Idea: Like Lunar's item scale options: change the size of the item in your hand (for example a smaller sword), and optionally move it (left/right, up/down, forward/back). Optionally scale dropped items in the world too. Keep the old animations working with it.
 - Why: Many PvP players prefer a smaller held item so it blocks less of the screen.
 
+### S-023: Waypoints – let label scale go below 50%
+- Status: open
+- Version: both
+- Idea: The Waypoints label scale slider stops at 50%. Let it go lower, for example down to 10–25%, so labels can be small and subtle.
+- Why: At 50% labels can still be bigger than some players want, especially with many waypoints on screen.
+
+### S-024: Waypoints – ground marker, and full Lunar waypoint parity
+- Status: open
+- Version: both
+- Idea: Add Lunar's ground marker: a flat, glowing circle (hologram-style ring) drawn on the ground at the waypoint's exact center, in the waypoint's color, so you can see precisely where it is when you get close. Settings: on/off, size, opacity, and optionally a slow pulse.
+  - While doing this, compare the Waypoints module with Lunar's waypoints feature by feature (beam, ground marker, label options, distance, icons, fade when close, etc.) and add anything missing, so it reaches full parity.
+- Why: Beams show where a waypoint is from far away, but the ground marker shows the exact spot up close. With HCF waypoints like `/f focus` and `/f rally`, knowing the exact spot matters.
+
