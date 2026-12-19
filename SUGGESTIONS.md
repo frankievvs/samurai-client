@@ -263,14 +263,15 @@ main S-### numbers stay the same.
 - Notes: Frankie approved it. Being built with S-001 in the Clips work: an Auto clip on kill toggle, off by default, and a 5 to 60 second slider. Two kills close together extend one clip instead of saving twice.
 
 ### S-012: Auto Text hotkeys – send a chat message or command with one key
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Add an Auto Text (hotkey) module, the same as Lunar Client's. The user makes a list of entries, each with a keybind and a message or command, for example `/play bedwars_eight_one`, `/p warp`, or `gg`. Pressing the key sends that text in chat once. You can add, edit and remove entries in a simple list. Keys don't fire while a chat box or menu is open, and there's a short cooldown so holding the key doesn't spam.
 - Why: This is a standard feature in Lunar that PvP players use all the time (requeueing, party commands, gg). abcfrosty considers it a must-have rather than a nice-to-have, so please treat it as high priority.
 - Notes: Frankie approved it. Being built now as its own module: a list of keybinds that each send a message or command once, blocked while chat or a menu is open, with a short cooldown.
+- Notes: Shipped in 0.5.10. The Auto text module holds up to 16 keybinds, each sends a message or command once per press. Keys don't fire while chat or a menu is open, with a one second cooldown. Key clash warnings show.
 
 ### S-013: Zoom module – choose the zoom style (add OptiFine/Lunar-style smooth zoom)
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Add a "Zoom style" option to the Zoom module with two choices:
   - **Classic (current):** zooms in, and the mouse moves the same as normal.
@@ -278,14 +279,16 @@ main S-### numbers stay the same.
   Keep the user's existing zoom settings (key, zoom amount, scroll to zoom, etc.) working with both styles.
 - Why: Many players are used to how OptiFine and Lunar zoom feels and prefer it. abcfrosty prefers the smooth style.
 - Notes: Frankie approved it. Being built now: a Zoom style choice, Classic or Smooth, where Smooth uses cinematic camera smoothing while zoomed and restores your own camera setting after. The existing Smooth zoom setting only eases the zoom in and out.
+- Notes: Shipped in 0.5.10. A Zoom style choice: Classic or Smooth camera. Smooth gives the OptiFine and Lunar feel where looking glides while zoomed, and your own cinematic camera setting is restored after.
 
 ### S-014: Chat module – ping sound when your name is mentioned
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Add a "Mention ping" option to the Chat module, like Lunar's. When a chat message from another player contains your username (IGN), play a ping sound. Use the vanilla Minecraft note/ping sound by default (the one Lunar uses, for example the note block pling), with a volume slider. Optionally highlight the mention in chat. Don't ping on your own messages. If the Chat module already has this, just check it uses the vanilla ping sound and has a volume setting.
 - Why: You notice when someone is talking to you, even in busy chat.
 - Addition (abcfrosty, added after approval): make the highlight a **custom color you pick for your name**, like Lunar. Wherever your username appears in chat, it's drawn in that color (with an optional bold), so your name always stands out. Add a color picker (with chroma if the client has it), and an option to color your name only in mentions or everywhere in chat. Please fold this into the Mention ping work already in progress.
 - Notes: Frankie approved it. Being built now: a Mention ping option in the Chat module with the vanilla note block pling, a volume slider and an optional highlight. It never pings on your own messages.
+- Notes: Shipped in 0.5.10. The Chat module's Mention ping plays the vanilla note pling when someone else's message has your name, with a volume slider and an optional highlight. Never pings on your own messages.
 
 ### S-015: Sky picker – move skies out of the Pack mixer into the Custom skies module, with a preview grid and time-of-day modes
 - Status: open
