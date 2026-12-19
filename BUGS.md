@@ -85,3 +85,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Actual: The bottom of the text goes slightly past the bottom edge of the background.
 - Notes: Probably rounding when the label is scaled (the box height or text position isn't scaled the same way as the text, or the padding rounds to 0). Check it at every scale, including below 50% once S-023 lowers the minimum.
 
+### B-008: Auto text – 1 second delay applies across different keys
+- Status: open
+- Version: both
+- Steps: In Auto text (0.5.10), bind two lines to two different keys. Press one key, then the other key right after.
+- Expected: Different keys send right away. Only pressing the same key again should wait, and only briefly.
+- Actual: There's about a 1 second delay even when pressing a different key, so the cooldown seems to be shared by all keys instead of per key.
+- Notes: Requested change: **no cooldown between different keys**, and lower the cooldown for pressing the **same key** again from 1 second to **0.3 seconds**. Still never repeat while a key is held down, so it can't spam. Related: S-012.
+
