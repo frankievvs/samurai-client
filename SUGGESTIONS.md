@@ -288,7 +288,7 @@ main S-### numbers stay the same.
 - Why: You notice when someone is talking to you, even in busy chat.
 - Addition (abcfrosty, added after approval): make the highlight a **custom color you pick for your name**, like Lunar. Wherever your username appears in chat, it's drawn in that color (with an optional bold), so your name always stands out. Add a color picker (with chroma if the client has it), and an option to color your name only in mentions or everywhere in chat. Please fold this into the Mention ping work already in progress.
 - Notes: Frankie approved it. Being built now: a Mention ping option in the Chat module with the vanilla note block pling, a volume slider and an optional highlight. It never pings on your own messages.
-- Notes: Shipped in 0.5.10. The Chat module's Mention ping plays the vanilla note pling when someone else's message has your name, with a volume slider and an optional highlight. Never pings on your own messages.
+- Notes: Shipped in 0.5.10. The Chat module's Mention ping plays the vanilla note pling when someone else's message has your name, with a volume slider and an optional highlight. Never pings on your own messages. (abcfrosty: the custom name color part of the addition above isn't in 0.5.10, so it moved to S-026.)
 
 ### S-015: Sky picker – move skies out of the Pack mixer into the Custom skies module, with a preview grid and time-of-day modes
 - Status: open
@@ -403,4 +403,10 @@ main S-### numbers stay the same.
   - Waypoints are saved per server (and per world in singleplayer) and per dimension, so they only show where they belong. They stay between sessions.
   - Optional: a "death waypoint" set automatically where you last died.
 - Why: Personal waypoints are a core feature in Lunar and Badlion, and needed for marking bases, loot, raid targets and so on. Related: S-024, B-006.
+
+### S-026: Chat – pick your own color for your name
+- Status: open
+- Version: both
+- Idea: Split out from S-014, where it was added after approval but not shipped in 0.5.10 (0.5.10 marks your name in fixed bold yellow). Let the user pick the color for their name in chat, like Lunar: a color picker (with chroma if the client has it), bold on or off, and a choice to color your name only in mentions or everywhere it appears in chat.
+- Why: Your name always stands out in a color you like, which is a standard Lunar option. Related: S-014.
 

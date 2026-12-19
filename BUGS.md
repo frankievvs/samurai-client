@@ -77,3 +77,11 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Actual: No beam shows on the rally or f home waypoints. Labels and the rest seem to work. It probably affects all server waypoints, not just these two.
 - Notes: 0.5.8 fixed beams for servers on Apollo older than 1.2.7, so this may be a different case: a newer Apollo, the older Lunar API (non-Apollo), a waypoint the server marks with no beam, or a render setting hiding it. If the cause isn't clear, set this to `needs info` and say what abcfrosty should check (server, version, settings), and he'll add it.
 
+### B-007: Waypoint label text sticks out below its background at small sizes
+- Status: open
+- Version: 1.8.9 (probably both)
+- Steps: In the Waypoints module, set the label scale low (for example 50%) and look at a waypoint label in the world.
+- Expected: The text sits fully inside its background box at every scale.
+- Actual: The bottom of the text goes slightly past the bottom edge of the background.
+- Notes: Probably rounding when the label is scaled (the box height or text position isn't scaled the same way as the text, or the padding rounds to 0). Check it at every scale, including below 50% once S-023 lowers the minimum.
+
