@@ -387,7 +387,17 @@ main S-### numbers stay the same.
 ### S-024: Waypoints – ground marker, and full Lunar waypoint parity
 - Status: open
 - Version: both
-- Idea: Add Lunar's ground marker: a flat, glowing circle (hologram-style ring) drawn on the ground at the waypoint's exact center, in the waypoint's color, so you can see precisely where it is when you get close. Settings: on/off, size, opacity, and optionally a slow pulse.
+- Idea: Add Lunar's ground marker: a flat circle drawn on the ground at the waypoint's exact center, in the waypoint's solid color (not glowing), so you can see precisely where it is when you get close. Settings: on/off, size and opacity.
   - While doing this, compare the Waypoints module with Lunar's waypoints feature by feature (beam, ground marker, label options, distance, icons, fade when close, etc.) and add anything missing, so it reaches full parity.
 - Why: Beams show where a waypoint is from far away, but the ground marker shows the exact spot up close. With HCF waypoints like `/f focus` and `/f rally`, knowing the exact spot matters.
+
+### S-025: Personal waypoints (make your own, like Lunar)
+- Status: open
+- Version: both
+- Idea: Right now there are only server-sent waypoints. Add your own waypoints, like Lunar:
+  - **Create key** (placeholder: one key; B is already push-to-talk for proximity chat, so pick a free default): opens a small popup with your current coordinates filled in, plus a name field and a color picker. Save, and the waypoint appears with the same beam, label and ground marker (S-024) as server waypoints.
+  - **Waypoints menu key** (placeholder: M): a list of all your waypoints where you can edit the name, color and coordinates, show or hide, and delete. Filter by dimension (Overworld, Nether, End).
+  - Waypoints are saved per server (and per world in singleplayer) and per dimension, so they only show where they belong. They stay between sessions.
+  - Optional: a "death waypoint" set automatically where you last died.
+- Why: Personal waypoints are a core feature in Lunar and Badlion, and needed for marking bases, loot, raid targets and so on. Related: S-024, B-006.
 
