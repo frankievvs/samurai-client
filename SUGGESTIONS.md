@@ -162,11 +162,12 @@ main S-### numbers stay the same.
 - Notes: Frankie asked for a mod API in his own list, so it is approved. Not built yet. When it is built, how it works (where mod files go, how to load one, the guide and the example mod) will be written here.
 
 ### S-E16: Voice chat
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Built-in voice chat between Samurai users.
 - Why: Listed under "extras".
 - Notes: Proximity voice chat between Samurai players is being built now.
+- Notes: Shipped in 0.5.8.
 
 ### S-E17: Clipping feature
 - Status: done
@@ -185,11 +186,12 @@ main S-### numbers stay the same.
 ## Entries
 
 ### S-001: Clips mod – add microphone and desktop audio capture
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: The Clips mod currently seems to record only game audio. Add two new audio sources: your microphone, and full desktop (system) audio, such as Discord or music. Each gets its own simple on/off toggle alongside game audio. It needs to work reliably.
 - Why: Clips with your voice and the rest of your PC's sound are much more useful for sharing, and the toggles keep both optional.
 - Notes: Approved by Frankie. Being built now: Record microphone and Record desktop audio switches in Clips, each with a volume, off by default. Desktop audio leaves out the game's own sound so it is not doubled.
+- Notes: Shipped in 0.5.8.
 
 ### S-002: Make blurred GUI background optional and customizable
 - Status: done
@@ -199,11 +201,12 @@ main S-### numbers stay the same.
 - Notes: Already in the client since 0.5.0: Settings has a Menu blur switch and a strength slider.
 
 ### S-003: Nametags module (vanilla-style)
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Add a Nametags module that lets you see your own nametag in third person, plus other small vanilla nametag options (for example text shadow, background on/off, opacity).
 - Why: A common feature in other PvP clients.
 - Notes: Frankie asked for the same thing. Being built now: your own nametag in third person, nicknames for yourself and for other players, with vanilla nametag options.
+- Notes: Shipped in 0.5.8.
 
 ### S-004: Make settings consistent across all mods (plan for later)
 - Status: accepted
@@ -227,11 +230,12 @@ main S-### numbers stay the same.
 - Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update (abcfrosty): moved back to open and ready for Frankie to decide again. Please show him the full Idea and Why.
 
 ### S-007: Redesign the arrow above heads in Team View
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: The arrow shown above teammates' heads needs a clean, polished redesign, and it should be customizable (shape or style, size, color, opacity).
 - Why: The current arrow looks rough. Related to bug B-002 (arrow color is wrong).
 - Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update: Frankie approved it. Being built with B-002 in the waypoints work: a cleaner arrow with an outline, styles (arrow, chevron, dot), size, color and opacity, and server team colors as an option.
+- Notes: Shipped in 0.5.8.
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
 - Status: accepted
@@ -241,26 +245,29 @@ main S-### numbers stay the same.
 - Notes: Frankie asked for OptiFine-level video settings earlier. Planned for the next big update. Custom skies (B-003) come first.
 
 ### S-009: Turn off HUD modules directly from GUI edit mode
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: In the GUI/HUD edit mode (where you drag modules around), give each module that has an on-screen display a small "X" button, shown on hover or in a corner, that turns the module off right there. Modules without a visual display don't need it. Ideally there's also a quick way to turn a module back on without leaving edit mode, such as a right-click menu or a list of disabled modules.
 - Why: Right now you have to leave edit mode and go to the mods menu just to switch a module off, which slows down setting up your HUD.
 - Notes: Frankie asked for the same thing. Being built now: an X on each widget in the HUD layout editor (on hover or when selected) switches the module off, Delete does the same, and there is a quick way to bring it back. Locked modules show no X.
+- Notes: Shipped in 0.5.5.
 
 ### S-010: Skin changer – load a skin by username, with a 3D preview
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: In the skin changer, let the user type a Minecraft username and apply that player's current skin (and cape and slim/classic model if available), like Lunar Client does. Fetch it from Mojang's public profile API and cache it. Replace the current 2D preview with a 3D player model that you can rotate with the mouse, and ideally that idles or animates slightly.
 - Why: Typing a name is much faster than finding and downloading skin files by hand, and a 3D preview shows what the skin really looks like in game.
 - Notes: Frankie approved it. Being built now: a username field that fetches the skin and slim or classic model from Mojang's public API with a cache, and a 3D preview you can drag to rotate that idles. Capes belong to accounts and cannot be copied, so the cape part is not possible.
+- Notes: Shipped in 0.5.7. Since 0.8.0 it also works in a world, not only on the title screen.
 
 ### S-011: Clips mod – auto clip on kill
-- Status: accepted
+- Status: done
 - Version: both
 - Idea: Add one toggle to the Clips mod, "Auto clip on kill". When it's on, a clip saves automatically every time you get a kill. Add one setting for how many seconds before the kill the clip covers, for example a slider from 5 to 60 seconds. That's it: a toggle and a time setting. It reuses the existing clip recording.
 - Why: You never miss a good kill because you forgot to press the clip key. It's a small change on top of what Clips already does, and it goes well with S-001 (mic and desktop audio in clips).
 - Addition (abcfrosty, added after approval): add a toggle "Save kill clips in a separate Kills folder", on by default. When it's on, auto clips from kills go into a `Kills` subfolder inside the clips folder, so they're kept apart from clips saved by hand. If the client has a clips list or gallery, let it filter by Kills or All. Name each kill clip after who you killed, with the date and time so names never clash, for example `Kills/2026-12-18_21-40_killed-Notch.mp4`. If two kills are merged into one clip, list both names. Please fold this into the Clips work already in progress.
 - Notes: Frankie approved it. Being built with S-001 in the Clips work: an Auto clip on kill toggle, off by default, and a 5 to 60 second slider. Two kills close together extend one clip instead of saving twice.
+- Notes: Shipped in 0.5.8.
 
 ### S-012: Auto Text hotkeys – send a chat message or command with one key
 - Status: done

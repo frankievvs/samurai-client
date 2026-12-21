@@ -28,20 +28,22 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 ## Entries
 
 ### B-001: Waypoints module preview does not work
-- Status: in progress
+- Status: fixed
 - Version: both
 - Steps: Open the Waypoints module settings and use the preview.
 - Expected: The preview shows how the waypoint will look.
 - Actual: The preview doesn't work.
 - Notes: Same as a report from Frankie. A waypoints audit is adding a preview with sample waypoints, plus transparency and style for the top bar, and fixing beams. Ships in the next update.
+- Notes: Fixed in 0.5.8. The preview shows sample waypoints with the settings you pick.
 
 ### B-002: Arrow color customization in the Team Color mod is wrong
-- Status: in progress
+- Status: fixed
 - Version: both
 - Steps: In the Team Color mod, change the arrow color.
 - Expected: The arrow shows the color you picked.
 - Actual: The arrow color comes out wrong.
 - Notes: The arrow itself also needs a redesign, see S-007. Handled in the same waypoints work as B-001. The arrow will be checked pixel for pixel against the picked color. The redesign in S-007 is waiting on Frankie.
+- Notes: Fixed in 0.5.8 with the arrow redesign. The arrow shows the color you pick.
 
 ### B-003: Custom skies from texture packs don't show
 - Status: fixed
@@ -53,13 +55,14 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Not a setting. Samurai had no custom sky support. Adding native support for OptiFine and MCPatcher sky folders (sky properties, fades, blends, rotation, sun and moon), on by default as a Custom skies module. Fixed in 0.5.6 on 1.8.9 and 1.7.10. A new Custom skies module, on by default, draws OptiFine and MCPatcher sky folders (fades, blends, rotation, sun and moon), and the pack mixer's sky pick works too. 26.4.1 does not support pack skies yet.
 
 ### B-004: Team View arrow jitters while moving
-- Status: in progress
+- Status: fixed
 - Version: both
 - Steps: Turn on Team View with a teammate nearby, then walk, sprint or move the camera.
 - Expected: The arrow above the teammate's head moves smoothly with them.
 - Actual: The arrow jitters a lot while you or they are moving.
 - Notes: Fix this as part of the arrow redesign already in progress (S-007 and B-002). It's likely the arrow position isn't interpolated with partial ticks, so it snaps between tick positions instead of following the smoothly rendered player.
 - Notes: Sent to the waypoints and team arrow work (B-002, S-007). The arrow will follow the smoothly drawn player position each frame instead of snapping between ticks.
+- Notes: Fixed in 0.5.8. The arrow follows the teammate as drawn in each frame.
 
 ### B-005: FPS module – can't change the color of the "FPS" label, only the number
 - Status: fixed
@@ -98,17 +101,19 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Fixed in 0.5.11. Keys never shared a wait, so that part of the report was not the cause. The real fix lowered the same key wait to 0.3 seconds. Different keys now fire at once, and a held key still sends once.
 
 ### B-009: A 33rd server waypoint never appears (found during the B-006 sweep)
-- Status: open
+- Status: fixed
 - Version: both
 - Steps: On a server that sets many Lunar or Apollo waypoints, have more than 32 active at once, for example several faction markers plus a fresh /f rally.
 - Expected: New server waypoints appear.
 - Actual: The server marker store keeps the oldest 32 and drops the newest, so a 33rd waypoint such as a fresh rally never shows.
 - Notes: Found during the B-006 beam sweep. The cap should drop the oldest marker, not the newest, or be raised.
+- Notes: Fixed in 0.10.0. Samurai keeps twice as many server waypoints, and a new one always gets a place.
 
 ### B-010: Server waypoints in canonical protobuf JSON are ignored (found during the B-006 sweep)
-- Status: open
+- Status: fixed
 - Version: both
 - Steps: On a server that sends apollo:json waypoints in canonical protobuf JSON, which uses lowerCamelCase field names.
 - Expected: The waypoints show, as they do in Lunar.
 - Actual: Samurai reads only the snake_case spelling, so those waypoints are ignored. Real Lunar accepts both.
 - Notes: Found during the B-006 beam sweep. Accept both the snake_case and lowerCamelCase field names on apollo:json.
+- Notes: Fixed in 0.10.0. Waypoints, teammates and titles are read in both spellings.
