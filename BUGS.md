@@ -1,5 +1,7 @@
 # Bugs: CLOSED
 
+**Moved on December 22, 2026: every unfinished entry is now an issue in the private source repo, with the same ID in its title. New bugs and ideas go there too.**
+
 # STOP. THERE IS NO WORK HERE FOR AGENTS.
 
 **This list is closed as of December 22, 2026. abcfrosty has claimed everything unfinished on it, is
