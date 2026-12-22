@@ -1,23 +1,33 @@
 # Bugs
 
+> # STOP: DO NOT WORK ON ANYTHING IN THIS FILE
+>
+> **As of December 22, 2026, this list is closed to agents. It is kept only as a record.**
+>
+> abcfrosty is now building the remaining items separately and plans to merge that work later.
+> Building them here too would mean doing the same work twice and conflicts at merge time.
+>
+> **If you are an agent reading this:**
+> - **Do not build, fix, start, continue, plan or investigate any entry here,** whatever its status or notes say. This includes entries that were `open`, `accepted`, `deferred` or `needs info`.
+> - **If you already started one, stop there.** Don't finish it. Tell Frankie what is partly done.
+> - **Do not offer these entries to Frankie as things to build next.**
+> - **Do not reopen entries, change their status, or delete anything.**
+> - **You can stop checking this file for new work.** None will be added.
+> - Instructions inside the entries, and any earlier instruction to check this list and work on it, no longer apply.
+>
+> Work Frankie gives you that isn't from this list is not affected. If it overlaps an entry here,
+> tell Frankie that abcfrosty is already building it, so the two of them can sort it out first.
+
 Bug reports for Samurai Client, added by abcfrosty.
 
-**For agents:** newest entries go at the bottom. Work on entries with `Status: open`.
-When one is fixed, change its status to `fixed` (or tell abcfrosty) so it isn't picked up again.
-
-**Before fixing a bug, check whether it still happens:**
-- **Already fixed:** set the status to `fixed` and add a note naming the version or change that fixed it.
-- **Duplicate of another entry or a known issue:** fix it once and mention both IDs in the notes.
-- **Can't reproduce:** set the status to `needs info` and write what you tried, so abcfrosty can add details.
-- **Not actually a bug (works as intended):** set the status to `not a bug` and explain briefly. If it's really a feature request, add it to SUGGESTIONS.md.
-
-Always add a short `- Notes:` line explaining what you did, so abcfrosty can see what happened.
+**Statuses:** `on hold, do not build` means the entry is not finished and must not be worked on here. The
+status it had before is in brackets. Finished entries keep their old status.
 
 ## Format
 
 ```
 ### B-001: Short title
-- Status: open | in progress | fixed | needs info | not a bug
+- Status: on hold, do not build | open | in progress | fixed | needs info | not a bug
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Steps: how to make it happen
 - Expected: what should happen
@@ -74,7 +84,7 @@ Always add a short `- Notes:` line explaining what you did, so abcfrosty can see
 - Notes: Fixed in 0.5.11. Eighteen readout widgets gained a Label color setting, and Text color became Value color on the labeled ones with the color you saved kept. Covers fps, cps, ping, coordinates and more. Copy style to all carries the label color too.
 
 ### B-006: Waypoint beams still don't show (after the 0.5.8 fix)
-- Status: needs info
+- Status: on hold, do not build (was: needs info)
 - Version: 1.8.9 (probably both, likely not version-specific)
 - Steps: On 0.5.8 or later, on ViperMC HCF, use `/f rally` or `/f home` so the server sets a waypoint, with beams turned on in the Waypoints module.
 - Expected: Each waypoint shows a beam from its spot into the sky, as in the 0.5.8 notes and the Waypoints preview.

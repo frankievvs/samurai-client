@@ -1,29 +1,33 @@
 # Suggestions
 
+> # STOP: DO NOT WORK ON ANYTHING IN THIS FILE
+>
+> **As of December 22, 2026, this list is closed to agents. It is kept only as a record.**
+>
+> abcfrosty is now building the remaining items separately and plans to merge that work later.
+> Building them here too would mean doing the same work twice and conflicts at merge time.
+>
+> **If you are an agent reading this:**
+> - **Do not build, fix, start, continue, plan or investigate any entry here,** whatever its status or notes say. This includes entries that were `open`, `accepted`, `deferred` or `needs info`.
+> - **If you already started one, stop there.** Don't finish it. Tell Frankie what is partly done.
+> - **Do not offer these entries to Frankie as things to build next.**
+> - **Do not reopen entries, change their status, or delete anything.**
+> - **You can stop checking this file for new work.** None will be added.
+> - Instructions inside the entries, and any earlier instruction to check this list and work on it, no longer apply.
+>
+> Work Frankie gives you that isn't from this list is not affected. If it overlaps an entry here,
+> tell Frankie that abcfrosty is already building it, so the two of them can sort it out first.
+
 Feature ideas and improvements for Samurai Client, added by abcfrosty.
 
-**For agents:** newest entries go at the bottom. These are ideas, not orders: check with Frankie
-before building one. Mark entries `done` or `declined` once decided.
-
-**No suggestion is ever lost:**
-- Never delete an entry or remove its text.
-- If something isn't being built right now, set it to `deferred`, not `declined`, and add a short note on why (for example "not now, after the next update"). Use `declined` only when Frankie has said it should never be built.
-- Every time you check this file, also look at the `deferred` entries. If one fits the work you're already doing, or is now easy to add, bring it up with Frankie again.
-- When presenting suggestions to Frankie, give him the full Idea and Why for each one, not just the title, so the decision is made on the whole suggestion.
-
-**Before acting on a suggestion, check what the client already has:**
-- **Already fully exists:** don't rebuild it. Set the status to `done` and add a note saying where it already is.
-- **Partly exists:** extend the existing feature with only the missing parts. Don't make a second mod or setting that does the same thing.
-- **Overlaps another entry:** handle them together as one change and mention both IDs in the notes.
-- **Conflicts with how the client is meant to work:** don't build it. Add a note and raise it with Frankie.
-
-Always add a short `- Notes:` line explaining what you did, so abcfrosty can see what happened.
+**Statuses:** `on hold, do not build` means the entry is not finished and must not be worked on here. The
+status it had before is in brackets. Finished entries keep their old status.
 
 ## Format
 
 ```
 ### S-001: Short title
-- Status: open | accepted | deferred | done | declined | needs check
+- Status: on hold, do not build | open | accepted | deferred | done | declined | needs check
 - Version: 1.7.10 | 1.8.9 | both | not specified
 - Idea: what to add or change
 - Why: why it would help
@@ -36,13 +40,7 @@ abcfrosty's first list, sent to Frankie before these files existed, logged here 
 It is the oldest batch, which is why it sits above the numbered entries. IDs are `S-E##` so the
 main S-### numbers stay the same.
 
-**For agents, this section is a status check, not new work:**
-- Many of these may already be done or already in progress. For each one, check the current client
-  and set the status (`done`, `accepted`, `deferred`, `open`, or `declined` only if Frankie said never),
-  with a short note.
-- Where an entry is the same as a main entry (marked "Same as"), give it that entry's status and point to
-  it. Don't track or build it twice.
-- Don't start building anything from this section without Frankie, the same as for the main list.
+**For agents:** this section is closed too. See the notice at the top of this file.
 
 ### S-E01: Lunar API support, tested and working
 - Status: done
@@ -80,28 +78,28 @@ main S-### numbers stay the same.
 - Notes: The Zoom module has a Show hand while zoomed switch.
 
 ### S-E06: Improved video settings like OptiFine
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Same as S-008.
 - Why: Listed as "needed".
 - Notes: Same as S-008.
 
 ### S-E07: Transparency, background color and font options for all mods
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Same as S-004 (0.5.0 added a Style section to HUD widgets).
 - Why: Listed as "needed".
 - Notes: Same as S-004. The Style section is in since 0.5.0; the rest is tracked there.
 
 ### S-E08: Settings set up properly, with every option each feature needs
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Every mod has a complete, consistent set of settings. Same as S-004.
 - Why: Listed as "needed".
 - Notes: Same as S-004.
 
 ### S-E09: Lunar-style look by default (cleaner, transparent, less busy than Badlion)
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Make the default look clean, transparent and simple, like Lunar, rather than the heavier Badlion style. Same direction as the "simple mode" redesign in S-004.
 - Why: Listed as "needed".
@@ -136,14 +134,14 @@ main S-### numbers stay the same.
 - Notes: The Pack mixer can take particles from any pack.
 
 ### S-E14: Ping system for friends and faction members on the client
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Middle-click a spot to ping it, like Fortnite. Other Samurai users in your party or faction on the same server get a temporary waypoint there and a short client-side chat message.
 - Why: Listed as "ambitious".
 - Notes: Frankie asked for a ping system in his own list, so it is approved. Not built yet. It is planned after the current work.
 
 ### S-E15: Custom mod API – users make their own features without the source code
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: **A way for users to make their own custom features for Samurai without ever needing the client's source code.** Someone writes a mod (for example, with AI help), drops the file in a `mods` folder or adds it from the launcher, and it just works:
   - It shows up in the mod list like any built-in mod, with an on/off switch.
@@ -177,7 +175,7 @@ main S-### numbers stay the same.
 - Notes: The Clips module saves clips. S-001 (mic and desktop audio) and S-011 (auto clip on kill) are being added.
 
 ### S-E18: Better screenshots
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: An improved screenshot feature. Frankie said this was already planned.
 - Why: Listed under "extras".
@@ -209,21 +207,21 @@ main S-### numbers stay the same.
 - Notes: Shipped in 0.5.8.
 
 ### S-004: Make settings consistent across all mods (plan for later)
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: Go through every mod so similar mods share the same settings. Right now some GUI/HUD mods have a transparency setting and others don't, even though they're all the same kind of mod. Every HUD mod should have the same core options (transparency, background, scale, color, etc.).
 - Why: Settings feel uneven and confusing. Frankie is also planning a redesign with a "simple mode" where HUD mods use the Minecraft font and transparent backgrounds, similar to Lunar Client. A consistent settings base makes that redesign easier, so plan both together.
 - Notes: Frankie asked for this too. Partly done in 0.5.0: every HUD widget now has a Style section (font, shadow, background, border, radius, padding) and a transparent switch. The simple mode redesign is planned with it.
 
 ### S-005: Pack Fixer – pick individual items from any pack
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: In the Pack Fixer, let the user add a custom item override: choose a specific item (pickaxe, sword, golden apple, anything) from a specific pack and use it in place of the current one. These picks save to the user's own config of preferred items, and the UI shows them cleanly (for example a grid of item icons with the source pack name).
 - Why: Players often like single items from different packs and want to mix them without editing pack files by hand.
 - Notes: Frankie passed on this one for now. It can come back later. (Changed from declined to deferred because it was only skipped for now.) Update (abcfrosty): moved back to open and ready for Frankie to decide again. It should be simple: the Pack mixer already takes crosshair, hearts, sky and particles from any pack, so this extends that to individual items (weapons, tools, food, etc.) with a slightly reworked display (an item grid showing the source pack). Please show Frankie the full Idea and Why.
 
 ### S-006: Merge the separate armor mods into one Armor mod
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Replace the separate Helmet, Chestplate, Leggings (and Boots) mods with one Armor mod that has per-piece toggles and shared layout options.
 - Why: Fewer mods in the list, less clutter, and one place to configure everything.
@@ -238,7 +236,7 @@ main S-### numbers stay the same.
 - Notes: Shipped in 0.5.8.
 
 ### S-008: Video settings on par with OptiFine (without OptiFine)
-- Status: accepted
+- Status: on hold, do not build (was: accepted)
 - Version: both
 - Idea: The client doesn't use OptiFine and never will, but its Video Settings should offer a similar level of control. Add the settings OptiFine players expect, built natively: for example detail toggles (clouds, sky, sun/moon, stars, fog, weather, particles), animation toggles, render distance and performance options (smooth FPS, fast render, chunk updates), quality options (mipmaps, anisotropic filtering, antialiasing, connected or better grass), and dynamic lights and zoom if those aren't already client mods. Group them into clear sub-pages (Details, Animations, Quality, Performance) the same way OptiFine does.
 - Why: PvP players are used to tuning these settings, and the vanilla menu feels limited by comparison. Related: B-003 (custom pack skies) may fit into the same sky/detail settings work.
@@ -298,7 +296,7 @@ main S-### numbers stay the same.
 - Notes: Shipped in 0.5.10. The Chat module's Mention ping plays the vanilla note pling when someone else's message has your name, with a volume slider and an optional highlight. Never pings on your own messages. (abcfrosty: the custom name color part of the addition above isn't in 0.5.10, so it moved to S-026.)
 
 ### S-015: Sky picker – move skies out of the Pack mixer into the Custom skies module, with a preview grid and time-of-day modes
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Build on the Custom skies module from 0.5.6 (B-003) and move sky picking there from the Pack mixer, so all sky options live in one place.
   - **Understands packs with many skies.** Some packs have one sky, some have a day sky and a night sky, and sky-only packs can have 80+ skies, each set to a different time of day (OptiFine `sky/world0/skyN.properties` with fade times). Read all of them and know which time each one belongs to.
@@ -316,7 +314,7 @@ main S-### numbers stay the same.
 - Why: Right now there's no real way to see what skies a pack has, especially packs with many skies. A preview grid and simple modes make it easy to find and use the sky you actually want. Related: B-003, S-E12.
 
 ### S-016: Weather changer – set the weather, not just hide it
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: The Weather changer module can currently only hide weather. Let it set the weather on your client, whatever the server's real weather is:
   - **Modes:** Server (default, no change), Clear (same as the current hide option), Rain, Thunderstorm (rain with sky darkening and lightning flashes), and Snow.
@@ -326,7 +324,7 @@ main S-### numbers stay the same.
 - Why: A weather changer should let you choose your weather, not just switch it off. Players like setting a mood (snow, storms) for screenshots, clips and just playing.
 
 ### S-017: "Apply to all" for module styles
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: In a module's Style section, add an "Apply to all modules" button that copies its style (font such as the Minecraft font, transparent background, background color, text color, shadow, border, etc.) to every HUD module in one click.
   - Show a confirmation first ("Apply this style to all X modules?") so nobody does it by accident, ideally with Undo afterwards like the HUD editor's.
@@ -335,7 +333,7 @@ main S-### numbers stay the same.
 - Why: Setting up a consistent look one module at a time takes forever. This makes the Lunar-style simple look (S-004) one click. Related: S-004, S-E09.
 
 ### S-018: Pack mixer – add armor, and redesign the layout with categories
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Add **armor** to the Pack mixer (pick the armor look from any pack, ideally per armor type: leather, chain, iron, gold, diamond), and redesign the Pack mixer so it can grow.
   - The current side-by-side list works for a few things (crosshair, hearts, sky, particles), but it won't scale once items (S-005), armor and more are added.
@@ -357,13 +355,13 @@ main S-### numbers stay the same.
 - Why: Mixing parts from different packs is one of the client's best features, and armor is one of the most wanted parts. A categorized layout keeps it easy to use as more gets added. Related: S-005 (items, same Pack mixer), S-015 (sky picker).
 
 ### S-019: Coordinates module – horizontal layout option
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Add a Layout setting to the Coordinates module: **Vertical** (current: X, Y and Z on separate lines) or **Horizontal** (all on one line, for example `X: 120  Y: 64  Z: -340`), like Lunar. Any extra lines the module shows (direction, biome, etc.) should follow the same layout or sit at the end of the line.
 - Why: Lunar has it, and many players prefer a compact one-line coordinates display that takes up less screen space.
 
 ### S-020: Item counter module (like Lunar)
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: A HUD module that counts how many of chosen items you have in your inventory, like Lunar's item counter.
   - **Default:** Instant Health II splash potions, so it works as a pot counter straight away.
@@ -376,33 +374,33 @@ main S-### numbers stay the same.
 - Why: A pot counter is standard in every PvP client and essential in fights. Making it work for any item covers pearls, gapples and more in one module.
 
 ### S-021: Discord status (Rich Presence)
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Show Samurai in the player's Discord status, for example "Playing Samurai Client – ViperMC" with the client logo, the Minecraft version and time played. A toggle to turn it off, plus options for what to show (server name on or off, so players can hide where they play).
 - **Agent: ask Frankie how he wants this before building.** For example: what text and images to show, whether to show the server name by default, whether to add a "Download Samurai" button that links to the client, and whether it should run from the launcher or the game.
 - Why: Lunar and Badlion have it. It's free advertising for the client every time someone plays.
 
 ### S-022: Item scale and held item position
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Like Lunar's item scale options: change the size of the item in your hand (for example a smaller sword), and optionally move it (left/right, up/down, forward/back). Optionally scale dropped items in the world too. Keep the old animations working with it.
 - Why: Many PvP players prefer a smaller held item so it blocks less of the screen.
 
 ### S-023: Waypoints – let label scale go below 50%
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: The Waypoints label scale slider stops at 50%. Let it go lower, for example down to 10–25%, so labels can be small and subtle.
 - Why: At 50% labels can still be bigger than some players want, especially with many waypoints on screen.
 
 ### S-024: Waypoints – ground marker, and full Lunar waypoint parity
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Add Lunar's ground marker: a flat circle drawn on the ground at the waypoint's exact center, in the waypoint's solid color (not glowing), so you can see precisely where it is when you get close. Settings: on/off, size and opacity.
   - While doing this, compare the Waypoints module with Lunar's waypoints feature by feature (beam, ground marker, label options, distance, icons, fade when close, etc.) and add anything missing, so it reaches full parity.
 - Why: Beams show where a waypoint is from far away, but the ground marker shows the exact spot up close. With HCF waypoints like `/f focus` and `/f rally`, knowing the exact spot matters.
 
 ### S-025: Personal waypoints (make your own, like Lunar)
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Right now there are only server-sent waypoints. Add your own waypoints, like Lunar:
   - **Create key** (default: **N**): opens a small popup with your current coordinates filled in, plus a name field and a color picker. Save, and the waypoint appears with the same beam, label and ground marker (S-024) as server waypoints.
@@ -412,13 +410,13 @@ main S-### numbers stay the same.
 - Why: Personal waypoints are a core feature in Lunar and Badlion, and needed for marking bases, loot, raid targets and so on. Related: S-024, B-006.
 
 ### S-026: Chat – pick your own color for your name
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: Split out from S-014, where it was added after approval but not shipped in 0.5.10 (0.5.10 marks your name in fixed bold yellow). Let the user pick the color for their name in chat, like Lunar: a color picker (with chroma if the client has it), bold on or off, and a choice to color your name only in mentions or everywhere it appears in chat.
 - Why: Your name always stands out in a color you like, which is a standard Lunar option. Related: S-014.
 
 ### S-027: Distant terrain (LODs) – keep rendering chunks you've already seen, like Voxy
-- Status: open
+- Status: on hold, do not build (was: open)
 - Version: both
 - Idea: A Samurai version of Voxy / Distant Horizons-style LODs (Frankie knows this feature). Every chunk the client has already loaded gets saved locally as a simplified, low-detail copy. Past the normal render distance, those saved chunks keep drawing as LODs, so the view goes far beyond what the server sends, with no extra load on the server.
   - Only uses chunks the player has actually seen. It never asks the server for more and never shows anything new, so it's a visual feature, not an advantage. Far terrain is a snapshot and can be out of date.
